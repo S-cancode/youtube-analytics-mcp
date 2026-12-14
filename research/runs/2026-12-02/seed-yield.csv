@@ -1,0 +1,45 @@
+term,pool,searches,scored,inNiche,winners,smallWinners,onlyHere,lastSearched,inSeeds,verdict
+openclaw google sheets,niche,1,1,1,0,0,0,2026-12-02,yes,dead: drop it
+n8n automation clients,niche,1,3,3,0,0,0,2026-12-02,yes,dead: drop it
+build an app with ai,niche,1,22,17,0,0,0,2026-12-02,yes,dead: drop it
+openclaw setup,niche,1,8,8,2,0,0,2026-12-02,yes,thin: no small-channel winner
+openclaw tutorial,niche,1,8,8,3,0,0,2026-12-02,yes,redundant: other terms found all its winners
+n8n automation,niche,1,14,14,3,0,0,2026-12-02,yes,redundant: other terms found all its winners
+openclaw skills,niche,1,4,4,4,0,0,2026-12-02,yes,redundant: other terms found all its winners
+n8n tutorial,niche,2,21,20,4,0,0,2026-12-02,yes,redundant: other terms found all its winners
+claude code skills,niche,1,16,16,5,0,0,2026-12-02,yes,redundant: other terms found all its winners
+ai agent runs 24/7,niche,1,15,15,7,0,3,2026-12-02,yes,keep
+ai automation agency,niche,2,14,13,8,0,4,2026-12-02,yes,keep
+mcp server tutorial,niche,1,8,8,3,1,2,2026-12-02,yes,keep
+claude code mcp,niche,1,11,11,5,1,1,2026-12-02,yes,keep
+ai model comparison coding,niche,1,10,9,5,1,4,2026-12-02,yes,keep
+ai employee,niche,2,15,15,7,1,5,2026-12-02,yes,keep
+hermes agent tutorial,niche,1,30,30,8,1,2,2026-12-02,yes,keep
+claude code agents,niche,1,20,20,11,1,1,2026-12-02,yes,keep
+ai agent tutorial,niche,2,32,29,13,1,0,2026-12-02,yes,redundant: other terms found all its winners
+claude code setup,niche,1,18,18,13,1,2,2026-12-02,yes,keep
+make money with ai agents,niche,2,40,39,21,1,7,2026-12-02,yes,keep
+claude code tutorial,niche,2,43,43,26,1,0,2026-12-02,yes,redundant: other terms found all its winners
+claude code,niche,2,37,37,27,1,2,2026-12-02,yes,keep
+multi agent system,niche,1,10,10,5,2,3,2026-12-02,yes,keep
+claude code vs codex,niche,1,7,7,6,2,6,2026-12-02,yes,keep
+openclaw,niche,2,18,18,7,2,3,2026-12-02,yes,keep
+ai agents explained,niche,2,33,32,15,2,7,2026-12-02,yes,keep
+grok bot agent,niche,1,27,27,9,3,6,2026-12-02,yes,keep
+personal ai assistant agent,niche,1,21,21,10,3,7,2026-12-02,yes,keep
+ai agent for small business,niche,1,26,26,10,3,2,2026-12-02,yes,keep
+ai agents for beginners,niche,2,33,30,18,3,1,2026-12-02,yes,keep
+build an ai agent,niche,2,38,37,19,3,1,2026-12-02,yes,keep
+ai agent team,niche,2,36,33,19,3,4,2026-12-02,yes,keep
+automate job applications with ai,niche,1,4,4,4,4,3,2026-12-02,yes,keep
+n8n ai agent,niche,2,33,32,15,4,3,2026-12-02,yes,keep
+best ai agent,niche,2,39,39,19,4,4,2026-12-02,yes,keep
+ai agent business,niche,2,41,40,19,4,1,2026-12-02,yes,keep
+claude code build app,niche,2,44,43,25,4,4,2026-12-02,yes,keep
+ai agent harness,niche,1,15,14,10,5,9,2026-12-02,yes,keep
+hermes agent,niche,2,47,47,16,5,8,2026-12-02,yes,keep
+vibe coding,niche,2,35,31,16,5,13,2026-12-02,yes,keep
+learn to code,format,1,18,18,10,0,6,2026-12-02,yes,keep
+start an online business,format,1,22,22,8,1,7,2026-12-02,yes,keep
+facebook ads tutorial,format,1,12,12,11,5,9,2026-12-02,yes,keep
+productivity system,format,1,35,35,18,6,18,2026-12-02,yes,keep

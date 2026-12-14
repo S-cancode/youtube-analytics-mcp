@@ -1,0 +1,6 @@
+[project]
+name = "youtube-analytics-mcp"
+version = "0.1.0"
+description = "Local MCP connector for your own YouTube channel analytics"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.2,<2"]

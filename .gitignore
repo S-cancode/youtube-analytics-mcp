@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+client_secret*.json
+token.json
+# --- added before first push ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.next/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+*.pem
+*.key
+google-credentials.json
+client_secret*.json
+token.json
+.mcp.json
+.claude/settings.local.json
+research/cache/

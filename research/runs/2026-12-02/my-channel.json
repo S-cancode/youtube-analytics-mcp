@@ -1,0 +1,820 @@
+{
+  "channel": {
+    "id": "UCgqVGw7OLmwZDQD08dEhmdQ",
+    "viewCount": "17401",
+    "subscriberCount": "94",
+    "hiddenSubscriberCount": false,
+    "videoCount": "37"
+  },
+  "median": {
+    "long": 181.5,
+    "short": 405
+  },
+  "uploads": [
+    {
+      "id": "pjMI73ilfug",
+      "title": "Day in The Life of an Engineer in London",
+      "published": "2026-12-01",
+      "minutes": 0.7,
+      "kind": "short",
+      "views": 691,
+      "multiple": 1.8
+    },
+    {
+      "id": "FNBZwYVJyFQ",
+      "title": "I Don't Fill In Job Applications Anymore. My AI Agent Does.#shorts #aiagent #agenticai #hermesagent",
+      "published": "2026-11-26",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 151,
+      "multiple": 0.4,
+      "avgViewedPct": 54.9,
+      "avgViewSeconds": 29,
+      "subsGained": 1,
+      "impressions": 51,
+      "ctrPct": 1.96
+    },
+    {
+      "id": "qavFUMnqXq4",
+      "title": "My AI Agent Fills In Job Applications While I Sleep (Hermes Tutorial)",
+      "published": "2026-11-25",
+      "minutes": 10.8,
+      "kind": "long",
+      "views": 71,
+      "multiple": 0.4,
+      "avgViewedPct": 26.8,
+      "avgViewSeconds": 174,
+      "subsGained": 0,
+      "impressions": 398,
+      "ctrPct": 3.77,
+      "ctrBySource": {
+        "Suggested videos": [
+          310,
+          0.97
+        ],
+        "Browse features": [
+          42,
+          2.38
+        ],
+        "YouTube search": [
+          28,
+          17.86
+        ],
+        "YouTube channels": [
+          15,
+          33.33
+        ]
+      }
+    },
+    {
+      "id": "6egkrGChdKc",
+      "title": "Claude Code Builds my Snapchat!",
+      "published": "2026-11-22",
+      "minutes": 0.6,
+      "kind": "short",
+      "views": 294,
+      "multiple": 0.7,
+      "avgViewedPct": 224.2,
+      "avgViewSeconds": 73,
+      "subsGained": 0,
+      "impressions": 104,
+      "ctrPct": 4.81
+    },
+    {
+      "id": "o5nBTqhjpno",
+      "title": "ChatGPT Does Your Shopping For You! (AI News Update)",
+      "published": "2026-11-20",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 27,
+      "multiple": 0.1,
+      "avgViewedPct": 62.3,
+      "avgViewSeconds": 33,
+      "subsGained": 0,
+      "impressions": 87,
+      "ctrPct": 2.3
+    },
+    {
+      "id": "G7PWckMywM0",
+      "title": "Every Type of AI Agent Explained (Grok Bot, Hermes, Claude Code)",
+      "published": "2026-11-19",
+      "minutes": 12.2,
+      "kind": "long",
+      "views": 89,
+      "multiple": 0.5,
+      "avgViewedPct": 14.5,
+      "avgViewSeconds": 106,
+      "subsGained": 0,
+      "impressions": 575,
+      "ctrPct": 3.48,
+      "ctrBySource": {
+        "Browse features": [
+          280,
+          3.21
+        ],
+        "Suggested videos": [
+          149,
+          1.34
+        ],
+        "YouTube search": [
+          93,
+          3.23
+        ],
+        "YouTube channels": [
+          39,
+          12.82
+        ]
+      }
+    },
+    {
+      "id": "8DTpEFcpIOg",
+      "title": "GPT Astra 6.2 is 95% Cheaper Than Fable 5.2 ?? #openai #gpt",
+      "published": "2026-11-17",
+      "minutes": 0.7,
+      "kind": "short",
+      "views": 330,
+      "multiple": 0.8,
+      "avgViewedPct": 50.1,
+      "avgViewSeconds": 21,
+      "subsGained": 0,
+      "impressions": 265,
+      "ctrPct": 6.04
+    },
+    {
+      "id": "12iAiv8dISM",
+      "title": "The Biggest AI IPO Ever! #techtok #claudecode #ai #anthropic #anthropicipo",
+      "published": "2026-11-16",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 52,
+      "multiple": 0.1,
+      "avgViewedPct": 64.7,
+      "avgViewSeconds": 38,
+      "subsGained": 0,
+      "impressions": 111,
+      "ctrPct": 6.31
+    },
+    {
+      "id": "ieC6GSgQDg4",
+      "title": "Opus 5.5 vs Fable 5.2 Comparison #techtok #ai #anthropic #claude #claudecode",
+      "published": "2026-11-12",
+      "minutes": 0.6,
+      "kind": "short",
+      "views": 364,
+      "multiple": 0.9,
+      "avgViewedPct": 45.1,
+      "avgViewSeconds": 15,
+      "subsGained": 0,
+      "impressions": 153,
+      "ctrPct": 2.61
+    },
+    {
+      "id": "zhHzQGIjV3o",
+      "title": "I Hid 3 Traps in My Prompt. Only One AI Caught Them.",
+      "published": "2026-11-11",
+      "minutes": 8.4,
+      "kind": "long",
+      "views": 29,
+      "multiple": 0.1,
+      "avgViewedPct": 29.2,
+      "avgViewSeconds": 147,
+      "subsGained": 0,
+      "impressions": 364,
+      "ctrPct": 3.3,
+      "ctrBySource": {
+        "Suggested videos": [
+          167,
+          0.6
+        ],
+        "Browse features": [
+          124,
+          1.61
+        ],
+        "YouTube channels": [
+          63,
+          12.7
+        ],
+        "YouTube search": [
+          10,
+          10.0
+        ]
+      }
+    },
+    {
+      "id": "DVAbsRX7sx4",
+      "title": "What the Jensen Affair means for NVIDIA Investors",
+      "published": "2026-11-09",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 405,
+      "multiple": 1.0,
+      "avgViewedPct": 33.7,
+      "avgViewSeconds": 18,
+      "subsGained": 0,
+      "impressions": 159,
+      "ctrPct": 10.06
+    },
+    {
+      "id": "PGMwCzU5QdU",
+      "title": "Watch the full AI agent setup on my channel! #aiagents #hermes # #aiadvisory #claudecode #aishorts",
+      "published": "2026-11-07",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 93,
+      "multiple": 0.2,
+      "avgViewedPct": 85.4,
+      "avgViewSeconds": 46,
+      "subsGained": 0,
+      "impressions": 272,
+      "ctrPct": 4.04
+    },
+    {
+      "id": "kERfdl2eVJ4",
+      "title": "I Built an AI Agent Team to Grow My App (Hermes + Claude Code)",
+      "published": "2026-11-07",
+      "minutes": 11.1,
+      "kind": "long",
+      "views": 166,
+      "multiple": 0.8,
+      "avgViewedPct": 16.6,
+      "avgViewSeconds": 109,
+      "subsGained": 0,
+      "impressions": 1385,
+      "ctrPct": 2.96,
+      "ctrBySource": {
+        "Suggested videos": [
+          670,
+          1.19
+        ],
+        "Browse features": [
+          528,
+          2.08
+        ],
+        "YouTube search": [
+          117,
+          11.11
+        ],
+        "YouTube channels": [
+          70,
+          12.86
+        ]
+      }
+    },
+    {
+      "id": "cYXI8hR5yKk",
+      "title": "Code Editors are Finished! 🤯",
+      "published": "2026-11-04",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 297,
+      "multiple": 0.7,
+      "avgViewedPct": 37.7,
+      "avgViewSeconds": 18,
+      "subsGained": 1,
+      "impressions": 198,
+      "ctrPct": 3.03
+    },
+    {
+      "id": "1HJVEFybCRM",
+      "title": "Claude Code Entire Source Code Leaked!",
+      "published": "2026-03-31",
+      "minutes": 1.6,
+      "kind": "short",
+      "views": 935,
+      "multiple": 2.4,
+      "avgViewedPct": 41.5,
+      "avgViewSeconds": 38,
+      "subsGained": 3,
+      "impressions": 204,
+      "ctrPct": 2.45
+    }
+  ],
+  "shorts": [
+    {
+      "id": "Ne3VnjzUkn4",
+      "title": "The Craziest Open Claw Update!",
+      "published": "2026-03-13",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 1321,
+      "multiple": 3.4,
+      "avgViewedPct": 76.4,
+      "subsGained": 4
+    },
+    {
+      "id": "byUx19L6eoY",
+      "title": "Trump vs Anthropic",
+      "published": "2026-03-10",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 1234,
+      "multiple": 3.2,
+      "avgViewedPct": 48.1,
+      "subsGained": 1
+    },
+    {
+      "id": "eI8zm4tULWo",
+      "title": "Claude Code Setup in Under 1 Minute",
+      "published": "2026-02-05",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 1189,
+      "multiple": 3.1,
+      "avgViewedPct": 43.9,
+      "subsGained": 6
+    },
+    {
+      "id": "GSnNvabAZC8",
+      "title": "Claude Caused a $1 TRILLION Stock Crash",
+      "published": "2026-03-12",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 1130,
+      "multiple": 2.9,
+      "avgViewedPct": 48,
+      "subsGained": 3
+    },
+    {
+      "id": "o_bv7cklNJE",
+      "title": "Anthropic Almost Shut Down Claude with Open Claw",
+      "published": "2026-02-19",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 1055,
+      "multiple": 2.7,
+      "avgViewedPct": 46.8,
+      "subsGained": 1
+    },
+    {
+      "id": "1HJVEFybCRM",
+      "title": "Claude Code Entire Source Code Leaked!",
+      "published": "2026-03-31",
+      "minutes": 1.6,
+      "kind": "short",
+      "views": 935,
+      "multiple": 2.4,
+      "avgViewedPct": 41.5,
+      "avgViewSeconds": 38,
+      "subsGained": 3,
+      "impressions": 204,
+      "ctrPct": 2.45
+    },
+    {
+      "id": "wrK5s7Bxv1c",
+      "title": "OpenClaw Skills are Stealing Your info - Here’s the Fix",
+      "published": "2026-02-13",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 888,
+      "multiple": 2.3,
+      "avgViewedPct": 45.9,
+      "subsGained": 1
+    },
+    {
+      "id": "pjMI73ilfug",
+      "title": "Day in The Life of an Engineer in London",
+      "published": "2026-12-01",
+      "minutes": 0.7,
+      "kind": "short",
+      "views": 691,
+      "multiple": 1.8
+    },
+    {
+      "id": "cQHOyLhtVrw",
+      "title": "Build any website in 20 mins",
+      "published": "2026-02-06",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 646,
+      "multiple": 1.7,
+      "avgViewedPct": 81.2,
+      "subsGained": 1
+    },
+    {
+      "id": "c727OcI1keI",
+      "title": "AI Agent War! NVIDIA vs Anthropic vs OpenAI",
+      "published": "2026-03-19",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 601,
+      "multiple": 1.6,
+      "avgViewedPct": 49.5,
+      "subsGained": 2
+    },
+    {
+      "id": "I77FlZdMZj4",
+      "title": "Open Claw Just Had The Craziest Week in AI History",
+      "published": "2026-02-20",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 626,
+      "multiple": 1.6,
+      "avgViewedPct": 61.2,
+      "subsGained": 2
+    },
+    {
+      "id": "9zsxYd-3InU",
+      "title": "How to Customise your Clawdbot (screenshot this)",
+      "published": "2026-02-09",
+      "minutes": 0.4,
+      "kind": "short",
+      "views": 477,
+      "multiple": 1.2,
+      "avgViewedPct": 95.7,
+      "subsGained": 0
+    },
+    {
+      "id": "El61ScTtmpo",
+      "title": "One API Gives my OpenClaw Access to Every Content Creation Model",
+      "published": "2026-02-22",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 417,
+      "multiple": 1.1,
+      "avgViewedPct": 41.6,
+      "subsGained": 3
+    },
+    {
+      "id": "DVAbsRX7sx4",
+      "title": "What the Jensen Affair means for NVIDIA Investors",
+      "published": "2026-11-09",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 405,
+      "multiple": 1.0,
+      "avgViewedPct": 33.7,
+      "avgViewSeconds": 18,
+      "subsGained": 0,
+      "impressions": 159,
+      "ctrPct": 10.06
+    },
+    {
+      "id": "ieC6GSgQDg4",
+      "title": "Opus 5.5 vs Fable 5.2 Comparison #techtok #ai #anthropic #claude #claudecode",
+      "published": "2026-11-12",
+      "minutes": 0.6,
+      "kind": "short",
+      "views": 364,
+      "multiple": 0.9,
+      "avgViewedPct": 45.1,
+      "avgViewSeconds": 15,
+      "subsGained": 0,
+      "impressions": 153,
+      "ctrPct": 2.61
+    },
+    {
+      "id": "8DTpEFcpIOg",
+      "title": "GPT Astra 6.2 is 95% Cheaper Than Fable 5.2 ?? #openai #gpt",
+      "published": "2026-11-17",
+      "minutes": 0.7,
+      "kind": "short",
+      "views": 330,
+      "multiple": 0.8,
+      "avgViewedPct": 50.1,
+      "avgViewSeconds": 21,
+      "subsGained": 0,
+      "impressions": 265,
+      "ctrPct": 6.04
+    },
+    {
+      "id": "6egkrGChdKc",
+      "title": "Claude Code Builds my Snapchat!",
+      "published": "2026-11-22",
+      "minutes": 0.6,
+      "kind": "short",
+      "views": 294,
+      "multiple": 0.7,
+      "avgViewedPct": 224.2,
+      "avgViewSeconds": 73,
+      "subsGained": 0,
+      "impressions": 104,
+      "ctrPct": 4.81
+    },
+    {
+      "id": "cYXI8hR5yKk",
+      "title": "Code Editors are Finished! 🤯",
+      "published": "2026-11-04",
+      "minutes": 0.8,
+      "kind": "short",
+      "views": 297,
+      "multiple": 0.7,
+      "avgViewedPct": 37.7,
+      "avgViewSeconds": 18,
+      "subsGained": 1,
+      "impressions": 198,
+      "ctrPct": 3.03
+    },
+    {
+      "id": "FNBZwYVJyFQ",
+      "title": "I Don't Fill In Job Applications Anymore. My AI Agent Does.#shorts #aiagent #agenticai #hermesagent",
+      "published": "2026-11-26",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 151,
+      "multiple": 0.4,
+      "avgViewedPct": 54.9,
+      "avgViewSeconds": 29,
+      "subsGained": 1,
+      "impressions": 51,
+      "ctrPct": 1.96
+    },
+    {
+      "id": "NQWEzFeL0Us",
+      "title": "Google Just Banned Access to Open Claw Without Warning",
+      "published": "2026-02-23",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 145,
+      "multiple": 0.4,
+      "avgViewedPct": 60.2,
+      "subsGained": 0
+    },
+    {
+      "id": "J9prSoX4fZU",
+      "title": "How to connect Clawdbot to n8n",
+      "published": "2026-02-11",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 155,
+      "multiple": 0.4,
+      "avgViewedPct": 45.8,
+      "subsGained": 2
+    },
+    {
+      "id": "PGMwCzU5QdU",
+      "title": "Watch the full AI agent setup on my channel! #aiagents #hermes # #aiadvisory #claudecode #aishorts",
+      "published": "2026-11-07",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 93,
+      "multiple": 0.2,
+      "avgViewedPct": 85.4,
+      "avgViewSeconds": 46,
+      "subsGained": 0,
+      "impressions": 272,
+      "ctrPct": 4.04
+    },
+    {
+      "id": "3QwjPpzTXgE",
+      "title": "The AI Trend Everyone is Doing Right Now",
+      "published": "2026-02-10",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 100,
+      "multiple": 0.2,
+      "avgViewedPct": 39.0,
+      "subsGained": 0
+    },
+    {
+      "id": "o5nBTqhjpno",
+      "title": "ChatGPT Does Your Shopping For You! (AI News Update)",
+      "published": "2026-11-20",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 27,
+      "multiple": 0.1,
+      "avgViewedPct": 62.3,
+      "avgViewSeconds": 33,
+      "subsGained": 0,
+      "impressions": 87,
+      "ctrPct": 2.3
+    },
+    {
+      "id": "12iAiv8dISM",
+      "title": "The Biggest AI IPO Ever! #techtok #claudecode #ai #anthropic #anthropicipo",
+      "published": "2026-11-16",
+      "minutes": 1.0,
+      "kind": "short",
+      "views": 52,
+      "multiple": 0.1,
+      "avgViewedPct": 64.7,
+      "avgViewSeconds": 38,
+      "subsGained": 0,
+      "impressions": 111,
+      "ctrPct": 6.31
+    },
+    {
+      "id": "XNFAJflak0g",
+      "title": "NVIDIA's CEO Just Called OpenClaw the Most Important Software Ever Made",
+      "published": "2026-03-06",
+      "minutes": 0.9,
+      "kind": "short",
+      "views": 54,
+      "multiple": 0.1,
+      "avgViewedPct": 84.7,
+      "subsGained": 0
+    },
+    {
+      "id": "gqG5WAPga50",
+      "title": "Openclaw Runs Tasks While You Sleep",
+      "published": "2026-02-15",
+      "minutes": 1.2,
+      "kind": "short",
+      "views": 56,
+      "multiple": 0.1,
+      "avgViewedPct": 64.4,
+      "subsGained": 0
+    }
+  ],
+  "searchTerms": [
+    {
+      "insightTrafficSourceDetail": "astra 6.2 vs fable",
+      "views": 9,
+      "estimatedMinutesWatched": 1
+    },
+    {
+      "insightTrafficSourceDetail": "grok bot vs hermes",
+      "views": 3,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "hermes agent",
+      "views": 3,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "claude agent team",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "cs2",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "hermes desktop app",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "hermes kanban",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "samurai game",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "4 awps dust 2",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "ai agent swarm",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "astra 6.2",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "astra 6.2 vs",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "car stripping prank",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "chatgpt news",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "chatgpt update",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "chris redfield",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "claude hermes",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "claude orchestrator",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "cloverfield lane",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "corsair purevector",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "cyberpunk edits",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "fable 5.2 vs gpt 6.2 astra",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "gpt astra",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "gpt astra 6.2 test",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    },
+    {
+      "insightTrafficSourceDetail": "gpt astra 6.2 vs fable",
+      "views": 1,
+      "estimatedMinutesWatched": 0
+    }
+  ],
+  "ideasLog": [
+    {
+      "date": "2026-12-02",
+      "idea": "First agent free with Hermes",
+      "title": "Hermes Agent for Free: Your First Agent in [15] Minutes",
+      "format": "free / unlimited + build your first agent, Hermes name first",
+      "prediction": "Within 28 days: 550+ views (3x the channel's median long video, 182); home-feed click rate 4%+ (today 1.6-3.2%); search click rate 10%+ and search the largest source; average watched 30%+ (today 15-29%). Confidence medium to low",
+      "evidence": "merged on 2026-12-02 pass 2. 'build your first agent' 56% hit 19% flop n=16 (5 small); free/unlimited small 46%/15% n=79; Rajpalsinh 5.2k subs Hermes free setup 65k (19x); format crowded with Claude Code versions in Nov; packaged 2026-12-02: hermes+free 40% hit 0% flop n=10 (small 4 of 5, 3 channels, top winner is in Hindi); research title 'Build Your First AI Agent for Free in 15 Minutes (Hermes, No Coding)' dropped as a near-copy of 1M-sub channels in today's top results; brief in packaging/2026-12-02-free-hermes-setup/brief.md",
+      "status": "packaged",
+      "video_id": "",
+      "checked": "",
+      "result": ""
+    },
+    {
+      "date": "2026-12-02",
+      "idea": "Same jobs raw results",
+      "title": "I Made Hermes, Grok Bot & OpenClaw Do the Same 3 Jobs (Raw Results)",
+      "format": "same job / raw results",
+      "prediction": "Beats the channel's median long video by 3x within 28 days",
+      "evidence": "same job/raw results: 48% hit overall n=27, small channels 50% hit and 50% flop n=10; 327k and 944k on a 32k-sub channel",
+      "status": "proposed",
+      "video_id": "",
+      "checked": "",
+      "result": ""
+    },
+    {
+      "date": "2026-12-02",
+      "idea": "Agent harness explained",
+      "title": "What Is an Agent Harness? (Why the Same AI Is Smart in One App and Useless in Another)",
+      "format": "agent harness",
+      "prediction": "Beats the channel's median long video by 3x within 28 days",
+      "evidence": "harness topic small channels 67% hit 0% flop n=24; Andy 3.4k subs 171k (239x); Tarz N. 226 subs 14k; Caleb 130k subs 944k (14.7x). Ranked #1 on 2026-12-02 pass 2",
+      "status": "proposed",
+      "video_id": "",
+      "checked": "",
+      "result": ""
+    },
+    {
+      "date": "2026-12-02",
+      "idea": "Real jobs not demos",
+      "title": "Hermes Agent: 5 Real Jobs It Does for Me (Not Demos)",
+      "format": "use cases / real things it does",
+      "prediction": "At least matches the channel's median; 3x is possible but evidence is mixed",
+      "evidence": "use-case titles on small channels: 25% hit, 50% flop, n=16; one 3.3k-sub channel got 33k-71k per video in a series",
+      "status": "dropped",
+      "video_id": "",
+      "checked": "",
+      "result": "demoted 2026-12-02 pass 2: use-case titles 59% below median on small channels (n=17)"
+    },
+    {
+      "date": "2026-12-02",
+      "idea": "What my agent costs",
+      "title": "I Tracked What My AI Agent Cost for 30 Days",
+      "format": "limits / cost / pricing / tokens",
+      "prediction": "Uncertain; fold into the free-setup video before making it standalone",
+      "evidence": "limits/cost titles in the agent niche under 50k subs: 55% hit, n=20; 106k on a 15k-sub channel",
+      "status": "proposed",
+      "video_id": "",
+      "checked": "",
+      "result": ""
+    },
+    {
+      "date": "2026-12-02",
+      "idea": "Hermes feature decision",
+      "title": "Bot Mode vs Kanban in Hermes: Which Should You Use?",
+      "format": "X vs Y inside one tool",
+      "prediction": "At least 2x the channel's median long video within 28 days",
+      "evidence": "lead only: Percy Kintu 1,980 subs gets 9-28x on Hermes feature videos (34k, 33k, 14k); 'hermes kanban' already finds the channel",
+      "status": "proposed",
+      "video_id": "",
+      "checked": "",
+      "result": ""
+    }
+  ]
+}

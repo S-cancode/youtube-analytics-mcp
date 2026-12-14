@@ -1,0 +1,12 @@
+{
+  "2026-12-01": {
+    "units": 7012,
+    "full_runs": 1,
+    "note": "first run, estimated from 61 searches + 912 other calls"
+  },
+  "2026-12-02": {
+    "units": 1299,
+    "full_runs": 0,
+    "note": "includes 312 + 208 units used by packaging-skill test runs on copies of the research folder"
+  }
+}
